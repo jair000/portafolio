@@ -28,19 +28,25 @@ a{color:#1f5fa8}
 <h2>HABILIDADES TÉCNICAS</h2>
 <div class="hab">
 <b>Frontend</b><span>React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Astro, Tailwind CSS, Bootstrap, SASS</span>
-<b>Backend</b><span>NestJS, Node.js, Express, APIs REST, C#, ASP.NET Core MVC, Entity Framework, Strapi, POO</span>
+<b>Backend</b><span>NestJS, Node.js, Express, APIs REST, TypeORM, RabbitMQ, C#, ASP.NET Core MVC, Entity Framework, Strapi, POO</span>
+<b>Integraciones</b><span>SUNAT (facturación electrónica), WhatsApp Cloud API (Meta), Mercado Pago (OAuth), Flow, webhooks, OAuth 2 + PKCE</span>
 <b>Datos</b><span>SQL, PostgreSQL / Supabase, MySQL, MongoDB</span>
-<b>Herramientas</b><span>Git, GitHub, Figma, Lighthouse · WordPress, WooCommerce y PHP (intermedio)</span>
+<b>Herramientas</b><span>Git, GitHub, Playwright, Railway, Vercel, Figma, Lighthouse · WordPress, WooCommerce y PHP (intermedio)</span>
 </div>
 
 <h2>EXPERIENCIA</h2>
 <div class="fila"><span><b>Desarrollador Full Stack</b> · <span class="emp">Powip</span> (SaaS para tiendas online, Perú)</span><span class="f">Nov. 2026 – Actualidad</span></div>
 <ul>
-<li>Logré que negocios con varias razones sociales facturen a SUNAT desde una sola cuenta.</li>
-<li>Conecté WhatsApp, pagos en línea y tres empresas de envío para que las tiendas vendan, cobren y despachen desde un solo lugar.</li>
-<li>Entregué más de 200 cambios a producción en tres semanas, con IA (Claude Code) bajo mi revisión y despliegue.</li>
+<li>Implementé facturación electrónica SUNAT multi-RUC en producción (series y numeración por RUC): facturas, boletas, notas de crédito, anticipos, comunicación de baja y Nuevo RUS, con NestJS, Next.js y PostgreSQL.</li>
+<li>Reduje rechazos y duplicados de comprobantes: valido antes de numerar, reintento fallas temporales de SUNAT y consulto el estado antes de re-emitir.</li>
+<li>Construí un CRM de ventas sobre WhatsApp Cloud API (Meta): bandeja, varios números por tienda, coexistencia con la app y ventas desde el chat.</li>
+<li>Integré pagos online: Mercado Pago con OAuth por tienda y comisión de plataforma (marketplace fee) del 0,5 %, cobro recurrente con Flow sin cobro doble y webhooks de Yape/Gmoney en producción.</li>
+<li>Conecté 3 couriers (Shalom, MERCourier, Dinsides) con OAuth 2 + PKCE, cotización, guías, etiquetas y seguimiento; evité saturar la API de Shalom con cola propia (RabbitMQ) y base local, y añadí plan B manual cuando el proveedor cae.</li>
+<li>Aceleré la lista de guías de 5,0 s a 1,1 s (mediana en producción, muestra pequeña) y reduje 300 llamadas de inventario a 1 (benchmark local de 300 pedidos).</li>
+<li>Reforcé la seguridad: quité credenciales del repositorio, enmascaré el seguimiento público de pedidos, exigí sesión en consultas de usuarios y protegí la clave de recojo con token, bloqueo por IP y registro de visitas.</li>
+<li>Construí cotizaciones con descuento por línea, conversión a venta y PDF, y un módulo de repartidores; probé el pago de suscripciones de punta a punta contra el sandbox de Flow con Playwright.</li>
 </ul>
-<div class="st">NestJS · Next.js · TypeScript · PostgreSQL · WhatsApp API · SUNAT · Railway</div>
+<div class="st">NestJS · Next.js · TypeScript · PostgreSQL · TypeORM · RabbitMQ · WhatsApp Cloud API · SUNAT · Flow · Mercado Pago · Playwright · Railway · Vercel</div>
 
 <div class="fila"><span><b>Practicante de Desarrollo de Software</b> · <span class="emp">Grupo Sima</span></span><span class="f">Oct. 2026 – Actualidad</span></div>
 <ul>

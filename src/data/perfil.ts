@@ -69,12 +69,13 @@ export const trabajos: Trabajo[] = [
     cargo: "Desarrollador Full Stack",
     periodo: "Nov. 2026 – Actualidad",
     logros: [
-      "Logré que negocios con varias razones sociales facturen a SUNAT desde una sola cuenta.",
-      "Conecté WhatsApp, pagos en línea y tres empresas de envío para que las tiendas vendan, cobren y despachen desde un solo lugar.",
-      "Entregué más de 200 cambios a producción en tres semanas, con IA (Claude Code) bajo mi revisión y despliegue.",
+      "Implementé facturación electrónica SUNAT multi-RUC en producción: facturas, boletas, notas de crédito y comunicación de baja.",
+      "Construí un CRM sobre WhatsApp Cloud API (Meta): las vendedoras atienden y cierran ventas desde el chat.",
+      "Integré pagos online: Mercado Pago (OAuth por tienda, comisión 0,5 %), Flow y Yape vía webhooks Gmoney.",
+      "Conecté 3 couriers (Shalom, MERCourier, Dinsides) para cotizar, generar guías y rastrear envíos.",
+      "Aceleré la lista de guías de 5,0 s a 1,1 s en producción y reduje 300 llamadas de inventario a 1.",
     ],
-    stack: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "WhatsApp API", "SUNAT", "Railway"],
-    trofeo: "Facturación multi-RUC en producción",
+    stack: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "RabbitMQ", "Railway", "Vercel"],
   },
 ];
 
@@ -87,16 +88,10 @@ export const habilidades: GrupoHabilidades[] = [
 
 export const proyectos: Proyecto[] = [
   {
-    nombre: "Powip · Facturación electrónica",
-    descripcion: "Una empresa con varias razones sociales emite sus comprobantes a SUNAT desde una sola cuenta.",
-    stack: ["NestJS", "PostgreSQL", "SUNAT"],
-    estado: "En producción",
-  },
-  {
-    nombre: "Powip · CRM de ventas por WhatsApp",
-    descripcion: "Las vendedoras atienden y cierran ventas por chat, con el historial del cliente, sin salir de la plataforma.",
-    stack: ["NestJS", "WhatsApp API", "PostgreSQL"],
-    estado: "En producción",
+    nombre: "Powip · Plataforma para tiendas online",
+    descripcion: "Ventas y logística para tiendas: facturación SUNAT multi-RUC, CRM sobre WhatsApp, pagos online y 3 couriers.",
+    stack: ["NestJS", "Next.js", "PostgreSQL", "RabbitMQ"],
+    estado: "En producción · repositorio privado",
   },
   {
     nombre: "Web corporativa · Grupo Copacabana",

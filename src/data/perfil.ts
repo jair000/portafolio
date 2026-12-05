@@ -92,7 +92,8 @@ export const proyectos: Proyecto[] = [
     descripcion: "Ventas y logística para tiendas: facturación SUNAT multi-RUC, CRM sobre WhatsApp, pagos online y 3 couriers.",
     stack: ["NestJS", "Next.js", "PostgreSQL", "RabbitMQ"],
     imagen: "/img/web-powip.png",
-    estado: "En producción · repositorio privado",
+    estado: "En producción",
+    enlace: "https://www.powip.lat",
   },
   {
     nombre: "Web corporativa · Grupo Copacabana",

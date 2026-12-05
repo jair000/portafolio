@@ -195,7 +195,7 @@ export default function Inicio() {
               El siguiente nivel puede ser tu equipo.
             </h2>
             <p data-revelar-hijo className="mt-3 leading-relaxed text-[var(--tenue)]">
-              Busco mi próximo reto como desarrollador frontend o full stack, remoto o presencial en Lima. Escríbeme y conversamos.
+              Busco mi próximo reto como desarrollador full stack o frontend, remoto o presencial en Lima. Escríbeme y conversamos.
             </p>
             <div data-revelar-hijo className="mt-7 flex flex-wrap gap-3">
               <a href={`mailto:${perfil.correo}`} className="boton boton-moneda">

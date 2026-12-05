@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>CV Jairo Perez</title>
+<style>
+@page{size:A4;margin:7mm 10mm}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Calibri,Arial,sans-serif;font-size:8.5pt;line-height:1.25;color:#222;margin:0}
+h1{font-size:20pt;margin:0;color:#14213d;letter-spacing:.5px}
+.sub{color:#1f5fa8;font-weight:600;font-size:10.5pt;margin:2px 0}
+.con{color:#555;font-size:8.4pt}
+h2{font-size:9pt;letter-spacing:1.6px;color:#14213d;border-bottom:1.5px solid #1f5fa8;margin:8px 0 3px;padding-bottom:1px}
+p{margin:0 0 2px}
+.fila{display:flex;justify-content:space-between;gap:10px;margin-top:4px}
+.fila b{font-weight:700}.fila .f{color:#555;white-space:nowrap}
+.emp{color:#1f5fa8;font-weight:600}
+ul{margin:1px 0 1px;padding-left:14px}li{margin:0 0 1px}
+.st{color:#555}
+.hab{display:grid;grid-template-columns:84px 1fr;row-gap:0}
+.hab b{font-weight:700}
+a{color:#1f5fa8}
+</style></head><body>
+<h1>JAIRO PEREZ</h1>
+<div class="sub">Desarrollador Full Stack | NestJS · Next.js · TypeScript · PostgreSQL · React · C#</div>
+<div class="con">Lima, Perú · +51 904 354 430 · jairoo.andrea1204@gmail.com<br>jairo-perez.vercel.app · linkedin.com/in/jairope · github.com/jair000</div>
+
+<h2>PERFIL PROFESIONAL</h2>
+<p>Desarrollador full stack junior en Powip, plataforma peruana de ventas y logística para tiendas online: facturación electrónica SUNAT, CRM por WhatsApp, pagos y couriers, con NestJS, Next.js y PostgreSQL. Antes, práctica en proyectos reales: sitios en producción con React y Next.js, integración de APIs y CMS, mejoras de rendimiento, accesibilidad y SEO, y sistemas empresariales con C# (ERP y facturación SUNAT). Estudiante de Desarrollo de Software en Certus, acostumbrado a trabajar con SCRUM y Git. Desarrollo asistido por IA (Claude Code), con revisión, merge y despliegue propios.</p>
+
+<h2>HABILIDADES TÉCNICAS</h2>
+<div class="hab">
+<b>Frontend</b><span>React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Astro, Tailwind CSS, Bootstrap, SASS</span>
+<b>Backend</b><span>NestJS, Node.js, Express, APIs REST, TypeORM, RabbitMQ, C#, ASP.NET Core MVC, Entity Framework, Strapi, POO</span>
+<b>Integraciones</b><span>SUNAT (facturación electrónica), WhatsApp Cloud API, Flow, Mercado Pago, OAuth 2 + PKCE, webhooks</span>
+<b>Datos</b><span>SQL, PostgreSQL / Supabase, MySQL, MongoDB</span>
+<b>Herramientas</b><span>Git, GitHub, Playwright, Railway, Vercel, Figma, Lighthouse · WordPress, WooCommerce y PHP (intermedio)</span>
+</div>
+
+<h2>EXPERIENCIA</h2>
+<div class="fila"><span><b>Desarrollador Full Stack</b> · <span class="emp">Powip</span> (SaaS para tiendas online, Perú)</span><span class="f">Nov. 2026 – Actualidad</span></div>
+<ul>
+<li>Desarrollé la facturación electrónica SUNAT con varios RUC por empresa (series y numeración por RUC), notas de crédito, anticipos, comunicación de baja, regalos (31/13) y Nuevo RUS. Reduje comprobantes rechazados y duplicados: valido antes de numerar, reintento fallas temporales de SUNAT y consulto el estado antes de re-emitir.</li>
+<li>Integré WhatsApp Cloud API de Meta en un CRM de ventas por chat: bandeja, varios números por tienda, coexistencia con la app, ventas desde el chat y avisos al cliente.</li>
+<li>Implementé cobros con Flow (RUC extra recurrente, sin cobro doble, primer pago real en producción) y Mercado Pago por tienda con OAuth y comisión de plataforma del 0,5 %; dejé recibiendo webhooks de Yape/Gmoney en producción.</li>
+<li>Integré tres couriers (Shalom, MERCourier, Dinsides) con OAuth, cotización, guías, etiquetas y seguimiento; evité saturar la API de Shalom con cola propia y base local, y añadí plan B manual cuando el proveedor cae.</li>
+<li>Mejoré el rendimiento: una llamada de stock por almacén en lugar de una por pedido (300 → 1 en benchmark local) y mediana de la lista de guías de 5,0 s a 1,1 s en producción (muestra pequeña).</li>
+<li>Reforcé la seguridad: quité credenciales del repositorio, enmascaré el seguimiento público de pedidos, exigí sesión en consultas de usuarios y protegí la clave de recojo con token, bloqueo por IP y registro de visitas.</li>
+<li>Construí cotizaciones con descuento por línea, conversión a venta y PDF, y un módulo de repartidores; probé el pago de suscripciones de punta a punta contra el sandbox de Flow con Playwright.</li>
+<li>Entregué 203 pull requests en 14 repositorios (200 mergeados) entre el 13-nov y el 5-dic-2026, con migraciones aplicadas en orden antes de cada despliegue en Railway y Vercel.</li>
+</ul>
+<div class="st">NestJS · Next.js · TypeScript · PostgreSQL · TypeORM · RabbitMQ · WhatsApp Cloud API · SUNAT · Flow · Mercado Pago · Playwright · Railway · Vercel</div>
+
+<div class="fila"><span><b>Practicante de Desarrollo de Software</b> · <span class="emp">Grupo Sima</span></span><span class="f">Oct. 2026 – Actualidad</span></div>
+<ul>
+<li>Terminé el ERP de Sima Inmobiliaria, que otro programador había dejado a medias: ventas, cuotas, clientes, inmuebles, propietarios y cuentas bancarias. Corregí facturas, boletas y medios de pago, y creé el dashboard.</li>
+<li>Corregí la facturación electrónica de Sima Parking con SUNAT (ASMX y certificados digitales): eliminé valores fijos en el código y falsos aceptados, y agregué el envío de boletas con PDF, XML y CDR.</li>
+<li>En curso: implementar la misma lógica del ERP de Inmobiliaria y la facturación electrónica en Plaza Sima.</li>
+</ul>
+<div class="st">C# · ASP.NET Core MVC · ASMX · Entity Framework · React (Vite) · Facturación electrónica SUNAT · IIS</div>
+
+<div class="fila"><span><b>Practicante de Desarrollo de Software</b> · <span class="emp">CuscoCode / CodePerú</span></span><span class="f">Jul. 2026 – Set. 2026</span></div>
+<ul>
+<li>Desarrollé con un compañero, en dos semanas y sin experiencia previa en C#, una app de escritorio para la autoevaluación semanal de empleados (PDF con WebView2, dashboards y registro histórico); la usan 4 empresas en Cusco.</li>
+<li>Coordiné a 2 practicantes en una web WordPress para un restaurante y participé en la web corporativa de Grupo Copacabana (producción, Strapi, chatbot): Lighthouse rendimiento 66 → 94, accesibilidad 87 → 96, SEO 91 → 100.</li>
+<li>Estuve a cargo de la arquitectura y el frontend de la web de un centro comercial de Cusco (Next.js y Supabase); el proyecto no se concluyó por problemas internos de la empresa. Trabajé bajo SCRUM con Git y GitLab.</li>
+</ul>
+
+<h2>PROYECTOS</h2>
+<div class="fila"><span><b>Flow 360 · CRM de lealtad para barbería</b></span><span class="f">Next.js · TypeScript · Supabase</span></div>
+<p>Proyecto real (demo pública con datos de ejemplo): QR personal de un solo uso por cliente, 5 cortes desbloquean uno gratis, panel de cliente y de administración con control de acceso por rol (RLS). <a href="https://flow360-crm.vercel.app">flow360-crm.vercel.app</a></p>
+<div class="fila"><span><b>Importaciones Gian · Tienda en línea</b></span><span class="f">Next.js · TypeScript · Supabase · Tailwind CSS</span></div>
+<p>Proyecto real (demo pública): catálogo con filtros y búsqueda, carrito persistente y pedido por WhatsApp; pruebas visuales en Playwright en 3 resoluciones. <a href="https://e-commerce-gian-wsl.vercel.app">e-commerce-gian-wsl.vercel.app</a></p>
+<div class="fila"><span><b>Shipibo Yarinacocha · Sitio cultural</b></span><span class="f">Next.js · Sanity CMS · GSAP · Three.js</span></div>
+<p>Proyecto real (demo pública): sitio multipágina con contenido en Sanity CMS, animaciones y elementos 3D. <a href="https://shipibo-agents.vercel.app">shipibo-agents.vercel.app</a> · Portafolio 3D personal: <a href="https://jairo-perez.vercel.app">jairo-perez.vercel.app</a></p>
+
+<h2>EDUCACIÓN</h2>
+<div class="fila"><span><b>Desarrollo de Software</b> · Instituto Certus</span><span class="f">Mar. 2025 – En curso</span></div>
+<div><b>Bootcamp Full Stack</b> · Soy Henry &nbsp;&nbsp; <b>Diseño Gráfico</b> · IESTP Manuel Seoane Corrales</div>
+</body></html>
